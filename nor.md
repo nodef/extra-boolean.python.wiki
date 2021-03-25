@@ -2,8 +2,8 @@ Checks if all values are false.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
-> Similar: [or], [nor].<br>
-> Similar: [and], [or], [not], [xor].
+> Similar: [or_], [nor].<br>
+> Similar: [and_], [or_], [not_], [xor].
 
 <br>
 
@@ -40,8 +40,8 @@ nor(False, False, True, False)
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
 - [NOR gate](https://en.wikipedia.org/wiki/NOR_gate)
 
-[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[or_]: https://github.com/python3f/extra-boolean/wiki/or_
 [nor]: https://github.com/python3f/extra-boolean/wiki/nor
-[and]: https://github.com/python3f/extra-boolean/wiki/and_
-[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[and_]: https://github.com/python3f/extra-boolean/wiki/and_
+[not_]: https://github.com/python3f/extra-boolean/wiki/not_
 [xor]: https://github.com/python3f/extra-boolean/wiki/xor

@@ -3,7 +3,7 @@ Checks if even no. of values are true.
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [xor], [xnor].<br>
-> Similar: [and], [or], [not], [xor].
+> Similar: [and_], [or_], [not_], [xor].
 
 <br>
 
@@ -42,6 +42,6 @@ xnor(True, True, True, False)
 
 [xor]: https://github.com/python3f/extra-boolean/wiki/xor
 [xnor]: https://github.com/python3f/extra-boolean/wiki/xnor
-[and]: https://github.com/python3f/extra-boolean/wiki/and_
-[or]: https://github.com/python3f/extra-boolean/wiki/or_
-[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[and_]: https://github.com/python3f/extra-boolean/wiki/and_
+[or_]: https://github.com/python3f/extra-boolean/wiki/or_
+[not_]: https://github.com/python3f/extra-boolean/wiki/not_

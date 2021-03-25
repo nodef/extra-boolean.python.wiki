@@ -2,8 +2,8 @@ Checks if all values are true.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
-> Similar: [and], [nand].<br>
-> Similar: [and], [or], [not], [xor].
+> Similar: [and_], [nand].<br>
+> Similar: [and_], [or_], [not_], [xor].
 
 <br>
 
@@ -17,16 +17,16 @@ and_(a, b, ...)
 from extra_boolean import and_
 
 
-and(True, True)
+and_(True, True)
 # True
 
-and(True, False)
+and_(True, False)
 # False
 
-and(True, True, True, True)
+and_(True, True, True, True)
 # True
 
-and(True, False, True, True)
+and_(True, False, True, True)
 # False
 ```
 
@@ -41,8 +41,8 @@ and(True, False, True, True)
 - [AND gate](https://en.wikipedia.org/wiki/and__gate)
 - [Logical conjunction](https://en.wikipedia.org/wiki/Logical_conjunction)
 
-[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[and_]: https://github.com/python3f/extra-boolean/wiki/and_
 [nand]: https://github.com/python3f/extra-boolean/wiki/nand
-[or]: https://github.com/python3f/extra-boolean/wiki/or_
-[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[or_]: https://github.com/python3f/extra-boolean/wiki/or_
+[not_]: https://github.com/python3f/extra-boolean/wiki/not_
 [xor]: https://github.com/python3f/extra-boolean/wiki/xor
