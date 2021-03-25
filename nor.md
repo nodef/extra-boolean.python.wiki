@@ -1,4 +1,4 @@
-Checks if all values are False.
+Checks if all values are false.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
