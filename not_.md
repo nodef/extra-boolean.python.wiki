@@ -12,12 +12,13 @@ not_(a)
 ```
 
 ```python
-const {not} = require("extra-boolean");
+from extra_boolean import not_
 
-not(False);
+
+not(False)
 # True
 
-not(True);
+not(True)
 # False
 ```
 

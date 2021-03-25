@@ -8,30 +8,25 @@ Checks if even no. of values are true.
 <br>
 
 ```python
-xnor([a], [b], [c], [d], [e], [f], [g], [h])
+xnor(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {xnor} = require("extra-boolean");
+from extra_boolean import xnor
 
-xnor(True, True);
+
+xnor(True, True)
 # True
 
-xnor(False, True);
+xnor(False, True)
 # False
 
-xnor(True, True, False, False);
+xnor(True, True, False, False)
 # True
 
-xnor(True, True, True, False);
+xnor(True, True, True, False)
 # False
 ```
 

@@ -14,18 +14,19 @@ imply(a, b)
 ```
 
 ```python
-const {imply} = require("extra-boolean");
+from extra_boolean import imply
 
-imply(False, False);
+
+imply(False, False)
 # True
 
-imply(False, True);
+imply(False, True)
 # True
 
-imply(True, True);
+imply(True, True)
 # True
 
-imply(True, False);
+imply(True, False)
 # False
 ```
 

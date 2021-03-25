@@ -8,30 +8,25 @@ Checks if all values are false.
 <br>
 
 ```python
-nor([a], [b], [c], [d], [e], [f], [g], [h])
+nor(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {nor} = require("extra-boolean");
+from extra_boolean import nor
 
-nor(False, False);
+
+nor(False, False)
 # True
 
-nor(True, False);
+nor(True, False)
 # False
 
-nor(False, False, False, False);
+nor(False, False, False, False)
 # True
 
-nor(False, False, True, False);
+nor(False, False, True, False)
 # False
 ```
 

@@ -14,7 +14,8 @@ neq(a, b)
 ```
 
 ```python
-const {neq} = require("extra-boolean");
+from extra_boolean import neq
+
 
 neq(True, False)
 # True

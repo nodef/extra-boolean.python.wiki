@@ -10,16 +10,17 @@ parse(s)
 ```
 
 ```python
-const {parse} = require("extra-boolean");
+from extra_boolean import parse
 
-parse("1");
-parse("truthy");
-parse("not off");
+
+parse("1")
+parse("truthy")
+parse("not off")
 # True
 
-parse("not True");
-parse("inactive");
-parse("disabled");
+parse("not True")
+parse("inactive")
+parse("disabled")
 # False
 ```
 

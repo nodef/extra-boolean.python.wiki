@@ -14,18 +14,19 @@ eqv(a, b)
 ```
 
 ```python
-const {eqv} = require("extra-boolean");
+from extra_boolean import eqv
 
-eqv(False, False);
+
+eqv(False, False)
 # True
 
-eqv(True, True);
+eqv(True, True)
 # True
 
-eqv(False, True);
+eqv(False, True)
 # False
 
-eqv(True, False);
+eqv(True, False)
 # False
 ```
 

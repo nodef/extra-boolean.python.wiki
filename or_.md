@@ -8,30 +8,25 @@ Checks if any value is true.
 <br>
 
 ```python
-or_([a], [b], [c], [d], [e], [f], [g], [h])
+or_(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {or} = require("extra-boolean");
+from extra_boolean import or_
 
-or(True, False);
+
+or(True, False)
 # True
 
-or(False, False);
+or(False, False)
 # False
 
-or(False, True, False, True);
+or(False, True, False, True)
 # True
 
-or(False, False, False, False);
+or(False, False, False, False)
 # False
 ```
 

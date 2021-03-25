@@ -8,30 +8,25 @@ Checks if odd no. of values are true.
 <br>
 
 ```python
-xor([a], [b], [c], [d], [e], [f], [g], [h])
+xor(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {xor} = require("extra-boolean");
+from extra_boolean import xor
 
-xor(True, False);
+
+xor(True, False)
 # True
 
-xor(True, True);
+xor(True, True)
 # False
 
-xor(True, True, True, False);
+xor(True, True, True, False)
 # True
 
-xor(True, True, True, True);
+xor(True, True, True, True)
 # False
 ```
 

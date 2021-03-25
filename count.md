@@ -7,30 +7,25 @@ Counts no. of true values.
 <br>
 
 ```python
-count([a], [b], [c], [d], [e], [f], [g], [h])
+count(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {count} = require("extra-boolean");
+from extra_boolean import count
 
-count(True, True);
+
+count(True, True)
 # 2
 
-count(True, False);
+count(True, False)
 # 1
 
-count(True, True, True, False);
+count(True, True, True, False)
 # 3           ^     ^     ^
 
-count(False, True, False, False);
+count(False, True, False, False)
 # 1                  ^
 ```
 

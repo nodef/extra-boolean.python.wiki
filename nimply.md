@@ -14,18 +14,19 @@ nimply(a, b)
 ```
 
 ```python
-const {nimply} = require("extra-boolean");
+from extra_boolean import nimply
 
-nimply(True, False);
+
+nimply(True, False)
 # True
 
-nimply(True, True);
+nimply(True, True)
 # False
 
-nimply(False, True);
+nimply(False, True)
 # False
 
-nimply(False, False);
+nimply(False, False)
 # False
 ```
 

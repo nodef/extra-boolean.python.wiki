@@ -14,18 +14,19 @@ eq(a, b)
 ```
 
 ```python
-const {eq} = require("extra-boolean");
+from extra_boolean import eq
 
-eq(False, False);
+
+eq(False, False)
 # True
 
-eq(True, True);
+eq(True, True)
 # True
 
-eq(False, True);
+eq(False, True)
 # False
 
-eq(True, False);
+eq(True, False)
 # False
 ```
 

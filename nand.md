@@ -8,30 +8,25 @@ Checks if any value is false.
 <br>
 
 ```python
-nand([a], [b], [c], [d], [e], [f], [g], [h])
+nand(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-const {nand} = require("extra-boolean");
+from extra_boolean import nand
 
-nand(True, False);
+
+nand(True, False)
 # True
 
-nand(True, True);
+nand(True, True)
 # False
 
-nand(True, True, False, True);
+nand(True, True, False, True)
 # True
 
-nand(True, True, True, True);
+nand(True, True, True, True)
 # False
 ```
 

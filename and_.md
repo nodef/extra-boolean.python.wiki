@@ -11,27 +11,22 @@ Checks if all values are true.
 and_(a, b, ...)
 # a: 1st boolean
 # b: 2nd boolean
-# c: 3rd boolean
-# d: 4th boolean
-# e: 5th boolean
-# f: 6th boolean
-# g: 7th boolean
-# h: 8th boolean
 ```
 
 ```python
-import
+from extra_boolean import and_
 
-and(True, True);
+
+and(True, True)
 # True
 
-and(True, False);
+and(True, False)
 # False
 
-and(True, True, True, True);
+and(True, True, True, True)
 # True
 
-and(True, False, True, True);
+and(True, False, True, True)
 # False
 ```
 

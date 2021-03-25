@@ -14,18 +14,19 @@ imp(a, b)
 ```
 
 ```python
-const {imp} = require("extra-boolean");
+from extra_boolean import imp
 
-imp(False, False);
+
+imp(False, False)
 # True
 
-imp(False, True);
+imp(False, True)
 # True
 
-imp(True, True);
+imp(True, True)
 # True
 
-imp(True, False);
+imp(True, False)
 # False
 ```
 
