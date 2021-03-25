@@ -1,6 +1,6 @@
 Checks if even no. of values are true.
-[:newspaper:](https://python3f.github.io/extra-boolean/)
-[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/xnor)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/xnor)
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and_], [or_], [not_], [xor].

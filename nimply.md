@@ -1,6 +1,6 @@
 Checks if antecedent ⇏ consequent (a ⇏ b).
-[:newspaper:](https://python3f.github.io/extra-boolean/)
-[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/nimply)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/nimply)
 
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].

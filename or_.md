@@ -1,6 +1,6 @@
 Checks if any value is true.
-[:newspaper:](https://python3f.github.io/extra-boolean/)
-[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/or_)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/or_)
 
 > Similar: [or_], [nor].<br>
 > Similar: [and_], [or_], [not_], [xor].

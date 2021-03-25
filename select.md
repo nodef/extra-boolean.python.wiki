@@ -1,6 +1,6 @@
 Checks if ith value is true.
-[:newspaper:](https://python3f.github.io/extra-boolean/)
-[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/select)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/select)
 
 <br>
 
