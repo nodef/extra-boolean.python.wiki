@@ -1,6 +1,6 @@
 Checks if any value is false.
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [and], [nand].<br>
 > Similar: [and], [or], [not], [xor].
@@ -45,8 +45,8 @@ nand(true, true, true, true);
 - [And operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/and-operator)
 - [NAND gate](https://en.wikipedia.org/wiki/NAND_gate)
 
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[nand]: https://github.com/nodef/extra-boolean/wiki/nand
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[nand]: https://github.com/python3f/extra-boolean/wiki/nand
+[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[xor]: https://github.com/python3f/extra-boolean/wiki/xor

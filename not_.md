@@ -1,6 +1,6 @@
 Checks if value is false.
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [and], [or], [not], [xor].
 
@@ -32,7 +32,7 @@ not(true);
 - [NOT gate](https://en.wikipedia.org/wiki/Inverter_(logic_gate))
 - [Logical negation](https://en.wikipedia.org/wiki/Logical_negation)
 
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[xor]: https://github.com/python3f/extra-boolean/wiki/xor

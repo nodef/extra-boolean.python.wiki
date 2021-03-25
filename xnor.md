@@ -1,6 +1,6 @@
 Checks if even no. of values are true.
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -45,8 +45,8 @@ xnor(true, true, true, false);
 - [Xor operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/xor-operator)
 - [XNOR gate](https://en.wikipedia.org/wiki/XNOR_gate)
 
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
+[xor]: https://github.com/python3f/extra-boolean/wiki/xor
+[xnor]: https://github.com/python3f/extra-boolean/wiki/xnor
+[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[not]: https://github.com/python3f/extra-boolean/wiki/not_

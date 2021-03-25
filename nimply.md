@@ -1,6 +1,6 @@
 Checks if antecedent ⇏ consequent (a ⇏ b).
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [imply], [nimply].<br>
 > Similar: [imply], [eq].
@@ -39,6 +39,6 @@ nimply(false, false);
 - [Imp operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/imp-operator)
 - [NIMPLY gate](https://en.wikipedia.org/wiki/NIMPLY_gate)
 
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[nimply]: https://github.com/nodef/extra-boolean/wiki/nimply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
+[imply]: https://github.com/python3f/extra-boolean/wiki/imply
+[nimply]: https://github.com/python3f/extra-boolean/wiki/nimply
+[eq]: https://github.com/python3f/extra-boolean/wiki/eq

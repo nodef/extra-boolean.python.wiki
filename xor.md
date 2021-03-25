@@ -1,6 +1,6 @@
 Checks if odd no. of values are true.
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [xor], [xnor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -46,8 +46,8 @@ xor(true, true, true, true);
 - [XOR gate](https://en.wikipedia.org/wiki/XOR_gate)
 - [Exclusive or](https://en.wikipedia.org/wiki/Exclusive_or)
 
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
-[xnor]: https://github.com/nodef/extra-boolean/wiki/xnor
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[not]: https://github.com/nodef/extra-boolean/wiki/not
+[xor]: https://github.com/python3f/extra-boolean/wiki/xor
+[xnor]: https://github.com/python3f/extra-boolean/wiki/xnor
+[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[not]: https://github.com/python3f/extra-boolean/wiki/not_

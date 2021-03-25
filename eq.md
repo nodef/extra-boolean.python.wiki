@@ -1,6 +1,6 @@
 Checks if antecedent ⇔ consequent (a ⇔ b).
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [eq], [neq].<br>
 > Similar: [imply], [eq].
@@ -40,6 +40,6 @@ eq(true, false);
 - [Logical biconditional](https://en.wikipedia.org/wiki/Logical_biconditional)
 - [Logical equality](https://en.wikipedia.org/wiki/Logical_equality)
 
-[imply]: https://github.com/nodef/extra-boolean/wiki/imply
-[eq]: https://github.com/nodef/extra-boolean/wiki/eq
-[neq]: https://github.com/nodef/extra-boolean/wiki/neq
+[imply]: https://github.com/python3f/extra-boolean/wiki/imply
+[eq]: https://github.com/python3f/extra-boolean/wiki/eq
+[neq]: https://github.com/python3f/extra-boolean/wiki/neq

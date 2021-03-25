@@ -1,6 +1,6 @@
 Checks if any value is true.
-[:newspaper:](https://nodef.github.io/extra-boolean/)
-[:blue_book:](https://github.com/nodef/extra-boolean/wiki/)
+[:newspaper:](https://python3f.github.io/extra-boolean/)
+[:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
 > Similar: [or], [nor].<br>
 > Similar: [and], [or], [not], [xor].
@@ -43,11 +43,11 @@ or(false, false, false, false);
 
 - [Boolean operators: QBasic 1.1](https://www.qbasic.net/en/reference/qb11/Operators/boolean.htm)
 - [Or operator: Microsoft Docs](https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/or-operator)
-- [OR gate](https://en.wikipedia.org/wiki/OR_gate)
+- [OR gate](https://en.wikipedia.org/wiki/or__gate)
 - [Logical disjunction](https://en.wikipedia.org/wiki/Logical_disjunction)
 
-[or]: https://github.com/nodef/extra-boolean/wiki/or
-[nor]: https://github.com/nodef/extra-boolean/wiki/nor
-[and]: https://github.com/nodef/extra-boolean/wiki/and
-[not]: https://github.com/nodef/extra-boolean/wiki/not
-[xor]: https://github.com/nodef/extra-boolean/wiki/xor
+[or]: https://github.com/python3f/extra-boolean/wiki/or_
+[nor]: https://github.com/python3f/extra-boolean/wiki/nor
+[and]: https://github.com/python3f/extra-boolean/wiki/and_
+[not]: https://github.com/python3f/extra-boolean/wiki/not_
+[xor]: https://github.com/python3f/extra-boolean/wiki/xor
