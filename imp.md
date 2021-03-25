@@ -7,26 +7,26 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 
 <br>
 
-```javascript
+```python
 imp(a, b)
-// a: antecedent
-// b: consequent
+# a: antecedent
+# b: consequent
 ```
 
-```javascript
+```python
 const {imp} = require("extra-boolean");
 
-imp(false, false);
-// true
+imp(False, False);
+# True
 
-imp(false, true);
-// true
+imp(False, True);
+# True
 
-imp(true, true);
-// true
+imp(True, True);
+# True
 
-imp(true, false);
-// false
+imp(True, False);
+# False
 ```
 
 <br>

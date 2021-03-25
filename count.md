@@ -1,4 +1,4 @@
-Counts no. of true values.
+Counts no. of True values.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -6,32 +6,32 @@ Counts no. of true values.
 
 <br>
 
-```javascript
+```python
 count([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
+```python
 const {count} = require("extra-boolean");
 
-count(true, true);
-// 2
+count(True, True);
+# 2
 
-count(true, false);
-// 1
+count(True, False);
+# 1
 
-count(true, true, true, false);
-// 3           ^     ^     ^
+count(True, True, True, False);
+# 3           ^     ^     ^
 
-count(false, true, false, false);
-// 1                  ^
+count(False, True, False, False);
+# 1                  ^
 ```
 
 <br>

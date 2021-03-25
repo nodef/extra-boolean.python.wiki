@@ -7,26 +7,26 @@ Checks if antecedent ⇏ consequent (a ⇏ b).
 
 <br>
 
-```javascript
+```python
 nimply(a, b)
-// a: antecedent
-// b: consequent
+# a: antecedent
+# b: consequent
 ```
 
-```javascript
+```python
 const {nimply} = require("extra-boolean");
 
-nimply(true, false);
-// true
+nimply(True, False);
+# True
 
-nimply(true, true);
-// false
+nimply(True, True);
+# False
 
-nimply(false, true);
-// false
+nimply(False, True);
+# False
 
-nimply(false, false);
-// false
+nimply(False, False);
+# False
 ```
 
 <br>

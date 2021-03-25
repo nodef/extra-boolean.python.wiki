@@ -1,4 +1,4 @@
-Checks if all values are false.
+Checks if all values are False.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -7,32 +7,32 @@ Checks if all values are false.
 
 <br>
 
-```javascript
+```python
 nor([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
+```python
 const {nor} = require("extra-boolean");
 
-nor(false, false);
-// true
+nor(False, False);
+# True
 
-nor(true, false);
-// false
+nor(True, False);
+# False
 
-nor(false, false, false, false);
-// true
+nor(False, False, False, False);
+# True
 
-nor(false, false, true, false);
-// false
+nor(False, False, True, False);
+# False
 ```
 
 <br>

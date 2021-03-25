@@ -1,4 +1,4 @@
-Checks if even no. of values are true.
+Checks if even no. of values are True.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -7,32 +7,32 @@ Checks if even no. of values are true.
 
 <br>
 
-```javascript
+```python
 xnor([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
+```python
 const {xnor} = require("extra-boolean");
 
-xnor(true, true);
-// true
+xnor(True, True);
+# True
 
-xnor(false, true);
-// false
+xnor(False, True);
+# False
 
-xnor(true, true, false, false);
-// true
+xnor(True, True, False, False);
+# True
 
-xnor(true, true, true, false);
-// false
+xnor(True, True, True, False);
+# False
 ```
 
 <br>

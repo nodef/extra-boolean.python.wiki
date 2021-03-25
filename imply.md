@@ -7,26 +7,26 @@ Checks if antecedent ⇒ consequent (a ⇒ b).
 
 <br>
 
-```javascript
+```python
 imply(a, b)
-// a: antecedent
-// b: consequent
+# a: antecedent
+# b: consequent
 ```
 
-```javascript
+```python
 const {imply} = require("extra-boolean");
 
-imply(false, false);
-// true
+imply(False, False);
+# True
 
-imply(false, true);
-// true
+imply(False, True);
+# True
 
-imply(true, true);
-// true
+imply(True, True);
+# True
 
-imply(true, false);
-// false
+imply(True, False);
+# False
 ```
 
 <br>

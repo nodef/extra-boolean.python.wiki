@@ -4,23 +4,23 @@ Converts string to boolean.
 
 <br>
 
-```javascript
+```python
 parse(s)
-// s: a string
+# s: a string
 ```
 
-```javascript
+```python
 const {parse} = require("extra-boolean");
 
 parse("1");
 parse("truthy");
 parse("not off");
-// true
+# True
 
-parse("not true");
+parse("not True");
 parse("inactive");
 parse("disabled");
-// false
+# False
 ```
 
 <br>

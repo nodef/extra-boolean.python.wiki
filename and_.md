@@ -1,4 +1,4 @@
-Checks if all values are true.
+Checks if all values are True.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -7,32 +7,32 @@ Checks if all values are true.
 
 <br>
 
-```javascript
-and([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+```python
+and_(a, b, ...)
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
-const {and} = require("extra-boolean");
+```python
+import
 
-and(true, true);
-// true
+and(True, True);
+# True
 
-and(true, false);
-// false
+and(True, False);
+# False
 
-and(true, true, true, true);
-// true
+and(True, True, True, True);
+# True
 
-and(true, false, true, true);
-// false
+and(True, False, True, True);
+# False
 ```
 
 <br>

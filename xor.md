@@ -1,4 +1,4 @@
-Checks if odd no. of values are true.
+Checks if odd no. of values are True.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -7,32 +7,32 @@ Checks if odd no. of values are true.
 
 <br>
 
-```javascript
+```python
 xor([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
+```python
 const {xor} = require("extra-boolean");
 
-xor(true, false);
-// true
+xor(True, False);
+# True
 
-xor(true, true);
-// false
+xor(True, True);
+# False
 
-xor(true, true, true, false);
-// true
+xor(True, True, True, False);
+# True
 
-xor(true, true, true, true);
-// false
+xor(True, True, True, True);
+# False
 ```
 
 <br>

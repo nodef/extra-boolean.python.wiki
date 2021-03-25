@@ -7,26 +7,26 @@ Checks if antecedent ⇎ consequent (a ⇎ b).
 
 <br>
 
-```javascript
+```python
 neq(a, b)
-// a: antecedent
-// b: consequent
+# a: antecedent
+# b: consequent
 ```
 
-```javascript
+```python
 const {neq} = require("extra-boolean");
 
-neq(true, false)
-// true
+neq(True, False)
+# True
 
-neq(false, true)
-// true
+neq(False, True)
+# True
 
-neq(true, true)
-// false
+neq(True, True)
+# False
 
-neq(false, false)
-// false
+neq(False, False)
+# False
 ```
 
 <br>

@@ -1,4 +1,4 @@
-Checks if value is false.
+Checks if value is False.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -6,19 +6,19 @@ Checks if value is false.
 
 <br>
 
-```javascript
-not(a)
-// a: a boolean
+```python
+not_(a)
+# a: a boolean
 ```
 
-```javascript
+```python
 const {not} = require("extra-boolean");
 
-not(false);
-// true
+not(False);
+# True
 
-not(true);
-// false
+not(True);
+# False
 ```
 
 <br>

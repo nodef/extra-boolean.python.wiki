@@ -1,4 +1,4 @@
-Checks if any value is true.
+Checks if any value is True.
 [:newspaper:](https://python3f.github.io/extra-boolean/)
 [:blue_book:](https://github.com/python3f/extra-boolean/wiki/)
 
@@ -7,32 +7,32 @@ Checks if any value is true.
 
 <br>
 
-```javascript
-or([a], [b], [c], [d], [e], [f], [g], [h])
-// a: 1st boolean
-// b: 2nd boolean
-// c: 3rd boolean
-// d: 4th boolean
-// e: 5th boolean
-// f: 6th boolean
-// g: 7th boolean
-// h: 8th boolean
+```python
+or_([a], [b], [c], [d], [e], [f], [g], [h])
+# a: 1st boolean
+# b: 2nd boolean
+# c: 3rd boolean
+# d: 4th boolean
+# e: 5th boolean
+# f: 6th boolean
+# g: 7th boolean
+# h: 8th boolean
 ```
 
-```javascript
+```python
 const {or} = require("extra-boolean");
 
-or(true, false);
-// true
+or(True, False);
+# True
 
-or(false, false);
-// false
+or(False, False);
+# False
 
-or(false, true, false, true);
-// true
+or(False, True, False, True);
+# True
 
-or(false, false, false, false);
-// false
+or(False, False, False, False);
+# False
 ```
 
 <br>

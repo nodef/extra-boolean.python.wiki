@@ -7,26 +7,26 @@ Checks if antecedent ⇔ consequent (a ⇔ b).
 
 <br>
 
-```javascript
+```python
 eq(a, b)
-// a: antecedent
-// b: consequent
+# a: antecedent
+# b: consequent
 ```
 
-```javascript
+```python
 const {eq} = require("extra-boolean");
 
-eq(false, false);
-// true
+eq(False, False);
+# True
 
-eq(true, true);
-// true
+eq(True, True);
+# True
 
-eq(false, true);
-// false
+eq(False, True);
+# False
 
-eq(true, false);
-// false
+eq(True, False);
+# False
 ```
 
 <br>
